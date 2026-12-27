@@ -27,6 +27,9 @@ export function HomePage() {
             <h1 mix={css({ margin: 0, fontSize: '38px', lineHeight: 1.15 })}>
               Blockchain-Based Academic Certificate Verification
             </h1>
+            <p mix={css({ maxWidth: '760px', margin: '16px 0 0', fontSize: '18px', lineHeight: 1.7, color: '#44526f' })}>
+              A beginner project that teaches how a school can register a certificate and later check whether a submitted document is unchanged.
+            </p>
           </header>
 
           <section aria-label="Project overview" mix={css({ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: '20px', '@media (max-width: 760px)': { gridTemplateColumns: '1fr' } })}>
